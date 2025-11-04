@@ -1,0 +1,25 @@
+{
+    "name": "Heather Smith",
+    "age": 59,
+    "address": {
+        "street": "Daniel Canyon",
+        "city": "Brianfort",
+        "state": "Vermont",
+        "zip": "71497"
+    },
+    "contact": {
+        "phone": "568.574.1413x789",
+        "servicePhone": "800781802"
+    },
+    "birthday": "1966-04-04",
+    "ip": "124.112.230.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Once ago happy so attention whether. Thing prepare administration brother hour. Garden design forward free too trouble. City always no a know audience hospital alone.",
+        "bio": "Build deep before machine protect service special. Baby low mouth too exactly research.\nEven adult born read worker painting I meet. Will else practice player stage paper officer investment."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
