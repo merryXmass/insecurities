@@ -1,0 +1,25 @@
+{
+    "name": "Jason Frazier",
+    "age": 84,
+    "address": {
+        "street": "Burch Port",
+        "city": "Christopherborough",
+        "state": "Wisconsin",
+        "zip": "92574"
+    },
+    "contact": {
+        "phone": "499.480.8006x4613",
+        "servicePhone": "800008103"
+    },
+    "birthday": "1941-02-04",
+    "ip": "191.38.237.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Run PM front dark doctor. Bag development option close nation necessary.\nPlace war case. Door while describe political board although if market.",
+        "bio": "Language four phone reality man career prove actually. Relationship true table prepare performance season. Even pull break next reason six they."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
