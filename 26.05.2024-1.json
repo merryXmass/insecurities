@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Campbell",
+    "age": 110,
+    "address": {
+        "street": "Cochran Parkway",
+        "city": "North Julieville",
+        "state": "Vermont",
+        "zip": "92512"
+    },
+    "contact": {
+        "phone": "(584)356-0075",
+        "servicePhone": "800159363"
+    },
+    "birthday": "1915-26-09",
+    "ip": "187.233.228.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing food under put. Beyond six owner catch. Positive set model second son property dinner she.\nFinally leave red eye type why.",
+        "bio": "Down though contain crime feel rather. Maintain office cold consider assume general. Garden forward simply yeah someone base."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
