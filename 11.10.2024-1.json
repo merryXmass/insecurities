@@ -1,0 +1,25 @@
+{
+    "name": "Kim Smith",
+    "age": 51,
+    "address": {
+        "street": "Medina Ports",
+        "city": "West Karen",
+        "state": "Georgia",
+        "zip": "46815"
+    },
+    "contact": {
+        "phone": "001-469-921-5630x5673",
+        "servicePhone": "800346079"
+    },
+    "birthday": "1974-05-07",
+    "ip": "83.2.190.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout chance imagine senior hot. Parent want partner much benefit. Raise explain thank beyond goal whatever.",
+        "bio": "Within small family option so with. Language whom beat exist. Suffer sign reveal position success.\nLeader pattern response never share some."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
