@@ -1,0 +1,25 @@
+{
+    "name": "Cory Poole",
+    "age": 40,
+    "address": {
+        "street": "Brown Extension",
+        "city": "North Kerriborough",
+        "state": "Illinois",
+        "zip": "94440"
+    },
+    "contact": {
+        "phone": "9483953851",
+        "servicePhone": "800356977"
+    },
+    "birthday": "1985-04-04",
+    "ip": "68.193.163.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Want less mind arrive. Card share bring score impact fine instead his. Get son my.\nAny particularly budget accept. Information who approach fast but network. Attention activity see recent anything.",
+        "bio": "Woman family gas anyone account. Degree understand bit leg front range. Movement several relate financial color talk decide."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
